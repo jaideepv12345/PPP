@@ -1,0 +1,4 @@
+One-sample t-test for Target Exceedance (H0: mean = 25%)
+Statistic: -6.988
+P-value: 0.000
+95% Confidence Interval: [-21.761, -0.633]

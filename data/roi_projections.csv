@@ -1,0 +1,161 @@
+Country,Year,Investment_Type,ROI_Ratio
+Italy,2018,Infrastructure Hardening,1.76
+Italy,2018,Early Warning Systems,3.76
+Italy,2018,Business Continuity Planning,3.67
+Italy,2018,Community Training,2.94
+Italy,2018,Insurance Schemes,2.91
+Italy,2019,Infrastructure Hardening,2.62
+Italy,2019,Early Warning Systems,4.33
+Italy,2019,Business Continuity Planning,3.75
+Italy,2019,Community Training,3.65
+Italy,2019,Insurance Schemes,3.18
+Italy,2020,Infrastructure Hardening,3.2
+Italy,2020,Early Warning Systems,4.48
+Italy,2020,Business Continuity Planning,3.95
+Italy,2020,Community Training,3.47
+Italy,2020,Insurance Schemes,3.52
+Italy,2021,Infrastructure Hardening,3.27
+Italy,2021,Early Warning Systems,4.99
+Italy,2021,Business Continuity Planning,5.02
+Italy,2021,Community Training,4.16
+Italy,2021,Insurance Schemes,3.6
+Italy,2022,Infrastructure Hardening,4.06
+Italy,2022,Early Warning Systems,5.08
+Italy,2022,Business Continuity Planning,4.09
+Italy,2022,Community Training,3.9
+Italy,2022,Insurance Schemes,3.44
+Spain,2019,Infrastructure Hardening,2.39
+Spain,2019,Early Warning Systems,4.01
+Spain,2019,Business Continuity Planning,4.0
+Spain,2019,Community Training,3.1
+Spain,2019,Insurance Schemes,2.73
+Spain,2020,Infrastructure Hardening,3.05
+Spain,2020,Early Warning Systems,3.64
+Spain,2020,Business Continuity Planning,3.87
+Spain,2020,Community Training,3.53
+Spain,2020,Insurance Schemes,2.66
+Spain,2021,Infrastructure Hardening,3.44
+Spain,2021,Early Warning Systems,4.7
+Spain,2021,Business Continuity Planning,3.98
+Spain,2021,Community Training,3.79
+Spain,2021,Insurance Schemes,4.08
+Spain,2022,Infrastructure Hardening,3.45
+Spain,2022,Early Warning Systems,4.97
+Spain,2022,Business Continuity Planning,4.26
+Spain,2022,Community Training,3.65
+Spain,2022,Insurance Schemes,3.95
+Czech Republic,2019,Infrastructure Hardening,2.24
+Czech Republic,2019,Early Warning Systems,4.02
+Czech Republic,2019,Business Continuity Planning,3.36
+Czech Republic,2019,Community Training,3.14
+Czech Republic,2019,Insurance Schemes,2.9
+Czech Republic,2020,Infrastructure Hardening,3.11
+Czech Republic,2020,Early Warning Systems,4.15
+Czech Republic,2020,Business Continuity Planning,3.72
+Czech Republic,2020,Community Training,3.01
+Czech Republic,2020,Insurance Schemes,2.97
+Czech Republic,2021,Infrastructure Hardening,3.21
+Czech Republic,2021,Early Warning Systems,4.83
+Czech Republic,2021,Business Continuity Planning,3.82
+Czech Republic,2021,Community Training,3.86
+Czech Republic,2021,Insurance Schemes,3.81
+Czech Republic,2022,Infrastructure Hardening,3.52
+Czech Republic,2022,Early Warning Systems,5.46
+Czech Republic,2022,Business Continuity Planning,4.17
+Czech Republic,2022,Community Training,3.53
+Czech Republic,2022,Insurance Schemes,3.17
+Greece,2019,Infrastructure Hardening,2.95
+Greece,2019,Early Warning Systems,4.2
+Greece,2019,Business Continuity Planning,3.48
+Greece,2019,Community Training,3.08
+Greece,2019,Insurance Schemes,2.46
+Greece,2020,Infrastructure Hardening,3.53
+Greece,2020,Early Warning Systems,4.34
+Greece,2020,Business Continuity Planning,3.83
+Greece,2020,Community Training,3.52
+Greece,2020,Insurance Schemes,3.24
+Greece,2021,Infrastructure Hardening,3.17
+Greece,2021,Early Warning Systems,4.36
+Greece,2021,Business Continuity Planning,4.24
+Greece,2021,Community Training,4.16
+Greece,2021,Insurance Schemes,3.8
+Greece,2022,Infrastructure Hardening,3.88
+Greece,2022,Early Warning Systems,4.75
+Greece,2022,Business Continuity Planning,4.1
+Greece,2022,Community Training,3.86
+Greece,2022,Insurance Schemes,3.72
+France,2020,Infrastructure Hardening,2.83
+France,2020,Early Warning Systems,3.49
+France,2020,Business Continuity Planning,3.96
+France,2020,Community Training,2.95
+France,2020,Insurance Schemes,2.67
+France,2021,Infrastructure Hardening,2.5
+France,2021,Early Warning Systems,3.8
+France,2021,Business Continuity Planning,4.05
+France,2021,Community Training,3.32
+France,2021,Insurance Schemes,2.71
+France,2022,Infrastructure Hardening,2.71
+France,2022,Early Warning Systems,4.5
+France,2022,Business Continuity Planning,4.6
+France,2022,Community Training,3.52
+France,2022,Insurance Schemes,2.95
+Germany,2020,Infrastructure Hardening,2.43
+Germany,2020,Early Warning Systems,3.92
+Germany,2020,Business Continuity Planning,2.69
+Germany,2020,Community Training,2.98
+Germany,2020,Insurance Schemes,2.73
+Germany,2021,Infrastructure Hardening,3.01
+Germany,2021,Early Warning Systems,4.85
+Germany,2021,Business Continuity Planning,4.14
+Germany,2021,Community Training,3.22
+Germany,2021,Insurance Schemes,2.77
+Germany,2022,Infrastructure Hardening,3.87
+Germany,2022,Early Warning Systems,4.62
+Germany,2022,Business Continuity Planning,4.1
+Germany,2022,Community Training,3.59
+Germany,2022,Insurance Schemes,3.46
+Netherlands,2020,Infrastructure Hardening,2.46
+Netherlands,2020,Early Warning Systems,3.83
+Netherlands,2020,Business Continuity Planning,3.34
+Netherlands,2020,Community Training,2.99
+Netherlands,2020,Insurance Schemes,2.64
+Netherlands,2021,Infrastructure Hardening,2.59
+Netherlands,2021,Early Warning Systems,4.33
+Netherlands,2021,Business Continuity Planning,3.72
+Netherlands,2021,Community Training,3.75
+Netherlands,2021,Insurance Schemes,2.3
+Netherlands,2022,Infrastructure Hardening,3.43
+Netherlands,2022,Early Warning Systems,4.97
+Netherlands,2022,Business Continuity Planning,3.48
+Netherlands,2022,Community Training,3.5
+Netherlands,2022,Insurance Schemes,3.29
+Portugal,2020,Infrastructure Hardening,2.08
+Portugal,2020,Early Warning Systems,3.77
+Portugal,2020,Business Continuity Planning,3.17
+Portugal,2020,Community Training,3.53
+Portugal,2020,Insurance Schemes,3.08
+Portugal,2021,Infrastructure Hardening,3.18
+Portugal,2021,Early Warning Systems,4.52
+Portugal,2021,Business Continuity Planning,3.46
+Portugal,2021,Community Training,3.14
+Portugal,2021,Insurance Schemes,3.25
+Portugal,2022,Infrastructure Hardening,2.73
+Portugal,2022,Early Warning Systems,4.81
+Portugal,2022,Business Continuity Planning,4.03
+Portugal,2022,Community Training,3.49
+Portugal,2022,Insurance Schemes,3.61
+Austria,2020,Infrastructure Hardening,2.63
+Austria,2020,Early Warning Systems,3.89
+Austria,2020,Business Continuity Planning,3.85
+Austria,2020,Community Training,2.68
+Austria,2020,Insurance Schemes,2.98
+Austria,2021,Infrastructure Hardening,2.98
+Austria,2021,Early Warning Systems,4.21
+Austria,2021,Business Continuity Planning,3.9
+Austria,2021,Community Training,2.92
+Austria,2021,Insurance Schemes,3.38
+Austria,2022,Infrastructure Hardening,3.04
+Austria,2022,Early Warning Systems,4.44
+Austria,2022,Business Continuity Planning,4.41
+Austria,2022,Community Training,3.39
+Austria,2022,Insurance Schemes,2.98

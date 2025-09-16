@@ -1,0 +1,39 @@
+PUBLIC-PRIVATE PARTNERSHIP INNOVATION PROJECT
+STATISTICAL METHODS DOCUMENTATION
+===============================================
+
+1. DESCRIPTIVE STATISTICS
+------------------------
+Method: Summary statistics (mean, median, min, max, quartiles, standard deviation) using pandas describe()
+Purpose: To provide an overview of the central tendency and dispersion of all variables
+Formula: Standard formulas for mean, median, std dev, etc.
+
+2. REGRESSION ANALYSIS
+--------------------
+Method: Ordinary Least Squares (OLS) Multiple Linear Regression using statsmodels.formula.api.ols
+Purpose: To identify factors influencing private investment and business continuity
+Formula: Y = β₀ + β₁X₁ + β₂X₂ + ... + βₚXₚ + ε
+  where Y is the dependent variable, X₁...Xₚ are independent variables,
+  β₀...βₚ are regression coefficients, and ε is the error term
+Evaluation metrics: R-squared, Adjusted R-squared, p-values, Confidence intervals
+
+3. MULTIVARIATE ANALYSIS
+----------------------
+Method: Pearson Correlation Analysis using pandas .corr() and Principal Component Analysis (PCA) using sklearn.decomposition.PCA
+Purpose: To identify relationships between variables and reduce dimensionality
+Formula for correlation coefficient: Standard Pearson r
+PCA: Linear transformation that maximizes variance along principal components
+
+4. STATISTICAL TESTS
+-----------------
+Methods: ANOVA (Analysis of Variance) using statsmodels.stats.anova_lm and One-Sample t-test using scipy.stats.ttest_1samp
+Purpose: To test for significant differences between groups (years, countries) and against target values
+ANOVA Formula: F = MSB / MSW
+t-test Formula: t = (x̄ - μ) / (s / sqrt(n))
+
+5. TIME SERIES ANALYSIS
+--------------------
+Method: Trend analysis and percentage change calculation using pandas .pct_change()
+Purpose: To analyze changes in key metrics over time
+Formula for growth rate: Growth Rate = (V₂ - V₁) / V₁ * 100
+

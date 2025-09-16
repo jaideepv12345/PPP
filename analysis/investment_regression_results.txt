@@ -1,0 +1,31 @@
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     Private_Investment_EUR   R-squared:                       0.165
+Model:                                OLS   Adj. R-squared:                 -0.078
+Method:                     Least Squares   F-statistic:                    0.6783
+Date:                    Thu, 22 May 2025   Prob (F-statistic):              0.689
+Time:                            12:02:02   Log-Likelihood:                -407.17
+No. Observations:                      32   AIC:                             830.3
+Df Residuals:                          24   BIC:                             842.1
+Df Model:                               7                                         
+Covariance Type:                nonrobust                                         
+===============================================================================================
+                                  coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------
+Intercept                    3.944e+05   3.14e+05      1.256      0.221   -2.54e+05    1.04e+06
+C(Year)[T.2019]              -1.96e+05   1.12e+05     -1.754      0.092   -4.27e+05    3.47e+04
+C(Year)[T.2020]             -1.982e+05   1.13e+05     -1.755      0.092   -4.31e+05    3.49e+04
+C(Year)[T.2021]             -1.777e+05   1.14e+05     -1.561      0.132   -4.13e+05    5.72e+04
+C(Year)[T.2022]             -1.451e+05   1.25e+05     -1.159      0.258   -4.04e+05    1.13e+05
+Private_Business_Influence  -2.045e+04   7.29e+04     -0.280      0.782   -1.71e+05     1.3e+05
+Private_Business_Engagement  5.292e+04   2.55e+05      0.208      0.837   -4.73e+05    5.79e+05
+Infrastructure_ROI           2.048e+04   4.65e+04      0.440      0.664   -7.55e+04    1.16e+05
+==============================================================================
+Omnibus:                        5.978   Durbin-Watson:                   0.506
+Prob(Omnibus):                  0.050   Jarque-Bera (JB):                2.790
+Skew:                           0.450   Prob(JB):                        0.248
+Kurtosis:                       1.868   Cond. No.                         103.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

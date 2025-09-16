@@ -1,0 +1,225 @@
+Country,Year,Stakeholder_Type,Engagement_Rate
+Italy,2018,Local Government,0.99
+Italy,2018,National Government,0.87
+Italy,2018,Private Businesses,0.7
+Italy,2018,NGOs,0.83
+Italy,2018,Community Representatives,0.74
+Italy,2018,Academic Institutions,0.81
+Italy,2018,International Organizations,0.63
+Italy,2019,Local Government,0.9
+Italy,2019,National Government,0.73
+Italy,2019,Private Businesses,0.78
+Italy,2019,NGOs,0.89
+Italy,2019,Community Representatives,0.74
+Italy,2019,Academic Institutions,0.89
+Italy,2019,International Organizations,0.65
+Italy,2020,Local Government,0.87
+Italy,2020,National Government,0.85
+Italy,2020,Private Businesses,0.89
+Italy,2020,NGOs,0.97
+Italy,2020,Community Representatives,0.77
+Italy,2020,Academic Institutions,0.89
+Italy,2020,International Organizations,0.74
+Italy,2021,Local Government,0.94
+Italy,2021,National Government,0.89
+Italy,2021,Private Businesses,0.88
+Italy,2021,NGOs,0.82
+Italy,2021,Community Representatives,0.87
+Italy,2021,Academic Institutions,0.92
+Italy,2021,International Organizations,0.72
+Italy,2022,Local Government,0.97
+Italy,2022,National Government,0.87
+Italy,2022,Private Businesses,0.86
+Italy,2022,NGOs,0.87
+Italy,2022,Community Representatives,0.77
+Italy,2022,Academic Institutions,0.85
+Italy,2022,International Organizations,0.81
+Spain,2019,Local Government,0.91
+Spain,2019,National Government,0.76
+Spain,2019,Private Businesses,0.72
+Spain,2019,NGOs,0.69
+Spain,2019,Community Representatives,0.79
+Spain,2019,Academic Institutions,0.69
+Spain,2019,International Organizations,0.66
+Spain,2020,Local Government,0.85
+Spain,2020,National Government,0.75
+Spain,2020,Private Businesses,0.82
+Spain,2020,NGOs,0.84
+Spain,2020,Community Representatives,0.78
+Spain,2020,Academic Institutions,0.81
+Spain,2020,International Organizations,0.73
+Spain,2021,Local Government,0.94
+Spain,2021,National Government,0.78
+Spain,2021,Private Businesses,0.89
+Spain,2021,NGOs,0.87
+Spain,2021,Community Representatives,0.71
+Spain,2021,Academic Institutions,0.82
+Spain,2021,International Organizations,0.82
+Spain,2022,Local Government,0.99
+Spain,2022,National Government,0.83
+Spain,2022,Private Businesses,0.83
+Spain,2022,NGOs,0.88
+Spain,2022,Community Representatives,0.9
+Spain,2022,Academic Institutions,0.87
+Spain,2022,International Organizations,0.77
+Czech Republic,2019,Local Government,0.93
+Czech Republic,2019,National Government,0.79
+Czech Republic,2019,Private Businesses,0.67
+Czech Republic,2019,NGOs,0.82
+Czech Republic,2019,Community Representatives,0.73
+Czech Republic,2019,Academic Institutions,0.78
+Czech Republic,2019,International Organizations,0.72
+Czech Republic,2020,Local Government,0.91
+Czech Republic,2020,National Government,0.85
+Czech Republic,2020,Private Businesses,0.76
+Czech Republic,2020,NGOs,0.86
+Czech Republic,2020,Community Representatives,0.66
+Czech Republic,2020,Academic Institutions,0.86
+Czech Republic,2020,International Organizations,0.73
+Czech Republic,2021,Local Government,0.99
+Czech Republic,2021,National Government,0.7
+Czech Republic,2021,Private Businesses,0.94
+Czech Republic,2021,NGOs,0.88
+Czech Republic,2021,Community Representatives,0.85
+Czech Republic,2021,Academic Institutions,0.79
+Czech Republic,2021,International Organizations,0.77
+Czech Republic,2022,Local Government,0.9
+Czech Republic,2022,National Government,0.82
+Czech Republic,2022,Private Businesses,0.95
+Czech Republic,2022,NGOs,0.89
+Czech Republic,2022,Community Representatives,0.81
+Czech Republic,2022,Academic Institutions,0.89
+Czech Republic,2022,International Organizations,0.77
+Greece,2019,Local Government,0.89
+Greece,2019,National Government,0.8
+Greece,2019,Private Businesses,0.8
+Greece,2019,NGOs,0.83
+Greece,2019,Community Representatives,0.74
+Greece,2019,Academic Institutions,0.83
+Greece,2019,International Organizations,0.74
+Greece,2020,Local Government,0.97
+Greece,2020,National Government,0.84
+Greece,2020,Private Businesses,0.7
+Greece,2020,NGOs,0.94
+Greece,2020,Community Representatives,0.7
+Greece,2020,Academic Institutions,0.83
+Greece,2020,International Organizations,0.67
+Greece,2021,Local Government,0.94
+Greece,2021,National Government,0.86
+Greece,2021,Private Businesses,0.86
+Greece,2021,NGOs,0.91
+Greece,2021,Community Representatives,0.87
+Greece,2021,Academic Institutions,0.86
+Greece,2021,International Organizations,0.73
+Greece,2022,Local Government,1.0
+Greece,2022,National Government,0.91
+Greece,2022,Private Businesses,0.79
+Greece,2022,NGOs,0.93
+Greece,2022,Community Representatives,0.84
+Greece,2022,Academic Institutions,0.84
+Greece,2022,International Organizations,0.82
+France,2020,Local Government,0.87
+France,2020,National Government,0.79
+France,2020,Private Businesses,0.67
+France,2020,NGOs,0.83
+France,2020,Community Representatives,0.68
+France,2020,Academic Institutions,0.71
+France,2020,International Organizations,0.76
+France,2021,Local Government,0.87
+France,2021,National Government,0.76
+France,2021,Private Businesses,0.65
+France,2021,NGOs,0.83
+France,2021,Community Representatives,0.69
+France,2021,Academic Institutions,0.89
+France,2021,International Organizations,0.76
+France,2022,Local Government,0.91
+France,2022,National Government,0.95
+France,2022,Private Businesses,0.89
+France,2022,NGOs,0.87
+France,2022,Community Representatives,0.67
+France,2022,Academic Institutions,0.95
+France,2022,International Organizations,0.67
+Germany,2020,Local Government,0.8
+Germany,2020,National Government,0.83
+Germany,2020,Private Businesses,0.8
+Germany,2020,NGOs,0.9
+Germany,2020,Community Representatives,0.76
+Germany,2020,Academic Institutions,0.81
+Germany,2020,International Organizations,0.72
+Germany,2021,Local Government,0.95
+Germany,2021,National Government,0.82
+Germany,2021,Private Businesses,0.77
+Germany,2021,NGOs,0.86
+Germany,2021,Community Representatives,0.72
+Germany,2021,Academic Institutions,0.8
+Germany,2021,International Organizations,0.63
+Germany,2022,Local Government,0.94
+Germany,2022,National Government,0.79
+Germany,2022,Private Businesses,0.78
+Germany,2022,NGOs,0.9
+Germany,2022,Community Representatives,0.86
+Germany,2022,Academic Institutions,0.89
+Germany,2022,International Organizations,0.66
+Netherlands,2020,Local Government,0.83
+Netherlands,2020,National Government,0.83
+Netherlands,2020,Private Businesses,0.63
+Netherlands,2020,NGOs,0.82
+Netherlands,2020,Community Representatives,0.76
+Netherlands,2020,Academic Institutions,0.73
+Netherlands,2020,International Organizations,0.69
+Netherlands,2021,Local Government,0.84
+Netherlands,2021,National Government,0.78
+Netherlands,2021,Private Businesses,0.78
+Netherlands,2021,NGOs,0.78
+Netherlands,2021,Community Representatives,0.78
+Netherlands,2021,Academic Institutions,0.81
+Netherlands,2021,International Organizations,0.74
+Netherlands,2022,Local Government,0.95
+Netherlands,2022,National Government,0.91
+Netherlands,2022,Private Businesses,0.85
+Netherlands,2022,NGOs,0.87
+Netherlands,2022,Community Representatives,0.8
+Netherlands,2022,Academic Institutions,0.87
+Netherlands,2022,International Organizations,0.74
+Portugal,2020,Local Government,0.88
+Portugal,2020,National Government,0.74
+Portugal,2020,Private Businesses,0.65
+Portugal,2020,NGOs,0.76
+Portugal,2020,Community Representatives,0.82
+Portugal,2020,Academic Institutions,0.72
+Portugal,2020,International Organizations,0.65
+Portugal,2021,Local Government,0.87
+Portugal,2021,National Government,0.85
+Portugal,2021,Private Businesses,0.75
+Portugal,2021,NGOs,0.92
+Portugal,2021,Community Representatives,0.73
+Portugal,2021,Academic Institutions,0.82
+Portugal,2021,International Organizations,0.67
+Portugal,2022,Local Government,1.0
+Portugal,2022,National Government,0.78
+Portugal,2022,Private Businesses,0.86
+Portugal,2022,NGOs,0.92
+Portugal,2022,Community Representatives,0.81
+Portugal,2022,Academic Institutions,0.83
+Portugal,2022,International Organizations,0.73
+Austria,2020,Local Government,0.88
+Austria,2020,National Government,0.77
+Austria,2020,Private Businesses,0.73
+Austria,2020,NGOs,0.94
+Austria,2020,Community Representatives,0.7
+Austria,2020,Academic Institutions,0.71
+Austria,2020,International Organizations,0.68
+Austria,2021,Local Government,1.0
+Austria,2021,National Government,0.77
+Austria,2021,Private Businesses,0.84
+Austria,2021,NGOs,0.94
+Austria,2021,Community Representatives,0.73
+Austria,2021,Academic Institutions,0.84
+Austria,2021,International Organizations,0.79
+Austria,2022,Local Government,0.92
+Austria,2022,National Government,0.83
+Austria,2022,Private Businesses,0.81
+Austria,2022,NGOs,0.84
+Austria,2022,Community Representatives,0.76
+Austria,2022,Academic Institutions,0.78
+Austria,2022,International Organizations,0.74

@@ -1,0 +1,114 @@
+PUBLIC-PRIVATE PARTNERSHIP INNOVATION PROJECT
+DESCRIPTIVE STATISTICS REPORT
+===============================================
+
+Summary Statistics for Stakeholder Influence Ratings:
+              Year  Influence_Rating
+count   224.000000        224.000000
+mean   2020.656250          3.458036
+std       1.109541          0.791620
+min    2018.000000          1.900000
+25%    2020.000000          2.800000
+50%    2021.000000          3.300000
+75%    2022.000000          4.200000
+max    2022.000000          5.000000
+
+Summary Statistics for Risk Perception Surveys:
+              Year  Risk_Perception
+count   160.000000       160.000000
+mean   2020.656250         4.878125
+std       1.110538         1.246311
+min    2018.000000         2.700000
+25%    2020.000000         3.800000
+50%    2021.000000         4.700000
+75%    2022.000000         6.100000
+max    2022.000000         7.000000
+
+Summary Statistics for Economic Vulnerability Indices:
+              Year  Vulnerability_Index
+count   160.000000           160.000000
+mean   2020.656250            68.073125
+std       1.110538            12.956486
+min    2018.000000            45.400000
+25%    2020.000000            59.275000
+50%    2021.000000            65.050000
+75%    2022.000000            76.825000
+max    2022.000000           100.000000
+
+Summary Statistics for Return-on-Investment Projections:
+              Year   ROI_Ratio
+count   160.000000  160.000000
+mean   2020.656250    3.561312
+std       1.110538    0.682447
+min    2018.000000    1.760000
+25%    2020.000000    3.047500
+50%    2021.000000    3.525000
+75%    2022.000000    4.002500
+max    2022.000000    5.460000
+
+Summary Statistics for Infrastructure Resilience Multipliers:
+              Year  Resilience_Multiplier
+count   160.000000             160.000000
+mean   2020.656250               5.556250
+std       1.110538               0.764437
+min    2018.000000               3.500000
+25%    2020.000000               5.000000
+50%    2021.000000               5.700000
+75%    2022.000000               6.200000
+max    2022.000000               6.900000
+
+Summary Statistics for Business Continuity Indices:
+              Year  Projected_Downtime_Days
+count   128.000000               128.000000
+mean   2020.656250                 9.475781
+std       1.111412                 4.086809
+min    2018.000000                 1.000000
+25%    2020.000000                 6.550000
+50%    2021.000000                 9.200000
+75%    2022.000000                12.200000
+max    2022.000000                18.800000
+
+Summary Statistics for Private Sector Investments:
+              Year  Private_Investment_EUR
+count    32.000000               32.000000
+mean   2020.656250           258625.000000
+std       1.124776            90342.270319
+min    2018.000000           143000.000000
+25%    2020.000000           178250.000000
+50%    2021.000000           221500.000000
+75%    2022.000000           326250.000000
+max    2022.000000           441000.000000
+
+Summary Statistics for Stakeholder Engagement Rates:
+              Year  Engagement_Rate
+count   224.000000       224.000000
+mean   2020.656250         0.814911
+std       1.109541         0.086429
+min    2018.000000         0.630000
+25%    2020.000000         0.750000
+50%    2021.000000         0.820000
+75%    2022.000000         0.872500
+max    2022.000000         1.000000
+
+Summary Statistics for Implementation Timeline:
+       Target_Months  Actual_Months  Time_Saved_Percent
+count      54.000000      54.000000                54.0
+mean        8.000000       6.000000                25.0
+std         4.551591       3.296654                 0.0
+min         2.000000       2.000000                25.0
+25%         4.000000       3.000000                25.0
+50%         7.500000       5.500000                25.0
+75%        12.000000       9.000000                25.0
+max        15.000000      11.000000                25.0
+
+Summary Statistics for Geographic Coverage:
+              Year  Target_Municipalities  Actual_Municipalities  Total_Municipalities  Coverage_Percentage  Target_Exceeded_By
+count    32.000000              32.000000              32.000000             32.000000            32.000000           32.000000
+mean   2020.656250               9.875000               8.781250             39.375000            22.565625          -11.196875
+std       1.124776               2.028029               3.452296             10.140147             7.562966           29.299989
+min    2018.000000               8.000000               3.000000             30.000000            10.000000          -62.500000
+25%    2020.000000               8.000000               6.000000             30.000000            16.025000          -38.550000
+50%    2021.000000               8.000000               8.500000             30.000000            24.000000            0.000000
+75%    2022.000000              12.000000              12.000000             50.000000            28.000000           12.500000
+max    2022.000000              12.000000              15.000000             50.000000            36.700000           37.500000
+

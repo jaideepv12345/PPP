@@ -1,0 +1,161 @@
+Country,Year,Infrastructure_Type,Resilience_Multiplier
+Italy,2018,Transportation,3.6
+Italy,2018,Energy,5.7
+Italy,2018,Water Supply,5.5
+Italy,2018,Communications,5.5
+Italy,2018,Healthcare Facilities,5.0
+Italy,2019,Transportation,5.1
+Italy,2019,Energy,5.8
+Italy,2019,Water Supply,6.2
+Italy,2019,Communications,4.8
+Italy,2019,Healthcare Facilities,6.2
+Italy,2020,Transportation,4.6
+Italy,2020,Energy,6.3
+Italy,2020,Water Supply,6.4
+Italy,2020,Communications,5.3
+Italy,2020,Healthcare Facilities,6.1
+Italy,2021,Transportation,4.8
+Italy,2021,Energy,6.2
+Italy,2021,Water Supply,5.9
+Italy,2021,Communications,4.9
+Italy,2021,Healthcare Facilities,6.7
+Italy,2022,Transportation,5.1
+Italy,2022,Energy,6.2
+Italy,2022,Water Supply,6.8
+Italy,2022,Communications,5.7
+Italy,2022,Healthcare Facilities,6.4
+Spain,2019,Transportation,3.9
+Spain,2019,Energy,5.6
+Spain,2019,Water Supply,5.6
+Spain,2019,Communications,5.0
+Spain,2019,Healthcare Facilities,5.1
+Spain,2020,Transportation,4.8
+Spain,2020,Energy,5.9
+Spain,2020,Water Supply,6.3
+Spain,2020,Communications,5.4
+Spain,2020,Healthcare Facilities,6.7
+Spain,2021,Transportation,5.0
+Spain,2021,Energy,5.2
+Spain,2021,Water Supply,5.9
+Spain,2021,Communications,5.0
+Spain,2021,Healthcare Facilities,6.2
+Spain,2022,Transportation,5.0
+Spain,2022,Energy,5.8
+Spain,2022,Water Supply,6.7
+Spain,2022,Communications,5.1
+Spain,2022,Healthcare Facilities,6.2
+Czech Republic,2019,Transportation,3.6
+Czech Republic,2019,Energy,5.1
+Czech Republic,2019,Water Supply,5.5
+Czech Republic,2019,Communications,4.4
+Czech Republic,2019,Healthcare Facilities,6.2
+Czech Republic,2020,Transportation,4.0
+Czech Republic,2020,Energy,6.8
+Czech Republic,2020,Water Supply,6.4
+Czech Republic,2020,Communications,5.1
+Czech Republic,2020,Healthcare Facilities,5.7
+Czech Republic,2021,Transportation,4.9
+Czech Republic,2021,Energy,5.7
+Czech Republic,2021,Water Supply,6.4
+Czech Republic,2021,Communications,6.2
+Czech Republic,2021,Healthcare Facilities,6.2
+Czech Republic,2022,Transportation,5.3
+Czech Republic,2022,Energy,5.8
+Czech Republic,2022,Water Supply,6.6
+Czech Republic,2022,Communications,6.1
+Czech Republic,2022,Healthcare Facilities,6.1
+Greece,2019,Transportation,4.9
+Greece,2019,Energy,5.8
+Greece,2019,Water Supply,5.8
+Greece,2019,Communications,5.1
+Greece,2019,Healthcare Facilities,6.2
+Greece,2020,Transportation,4.6
+Greece,2020,Energy,5.1
+Greece,2020,Water Supply,5.9
+Greece,2020,Communications,4.9
+Greece,2020,Healthcare Facilities,6.0
+Greece,2021,Transportation,4.8
+Greece,2021,Energy,6.0
+Greece,2021,Water Supply,5.9
+Greece,2021,Communications,5.4
+Greece,2021,Healthcare Facilities,6.4
+Greece,2022,Transportation,5.0
+Greece,2022,Energy,6.5
+Greece,2022,Water Supply,6.9
+Greece,2022,Communications,5.6
+Greece,2022,Healthcare Facilities,6.4
+France,2020,Transportation,3.5
+France,2020,Energy,5.7
+France,2020,Water Supply,6.1
+France,2020,Communications,4.9
+France,2020,Healthcare Facilities,5.3
+France,2021,Transportation,4.0
+France,2021,Energy,6.1
+France,2021,Water Supply,6.2
+France,2021,Communications,5.3
+France,2021,Healthcare Facilities,6.0
+France,2022,Transportation,4.6
+France,2022,Energy,6.3
+France,2022,Water Supply,6.2
+France,2022,Communications,5.2
+France,2022,Healthcare Facilities,6.0
+Germany,2020,Transportation,4.0
+Germany,2020,Energy,5.4
+Germany,2020,Water Supply,6.1
+Germany,2020,Communications,4.6
+Germany,2020,Healthcare Facilities,6.3
+Germany,2021,Transportation,4.0
+Germany,2021,Energy,5.6
+Germany,2021,Water Supply,6.0
+Germany,2021,Communications,5.6
+Germany,2021,Healthcare Facilities,6.1
+Germany,2022,Transportation,5.0
+Germany,2022,Energy,5.3
+Germany,2022,Water Supply,6.5
+Germany,2022,Communications,5.6
+Germany,2022,Healthcare Facilities,6.2
+Netherlands,2020,Transportation,4.6
+Netherlands,2020,Energy,5.3
+Netherlands,2020,Water Supply,6.6
+Netherlands,2020,Communications,5.7
+Netherlands,2020,Healthcare Facilities,5.7
+Netherlands,2021,Transportation,4.2
+Netherlands,2021,Energy,6.3
+Netherlands,2021,Water Supply,6.8
+Netherlands,2021,Communications,4.8
+Netherlands,2021,Healthcare Facilities,5.8
+Netherlands,2022,Transportation,4.5
+Netherlands,2022,Energy,5.4
+Netherlands,2022,Water Supply,6.0
+Netherlands,2022,Communications,4.8
+Netherlands,2022,Healthcare Facilities,5.9
+Portugal,2020,Transportation,4.2
+Portugal,2020,Energy,5.6
+Portugal,2020,Water Supply,6.6
+Portugal,2020,Communications,4.4
+Portugal,2020,Healthcare Facilities,6.2
+Portugal,2021,Transportation,4.3
+Portugal,2021,Energy,5.7
+Portugal,2021,Water Supply,6.5
+Portugal,2021,Communications,4.6
+Portugal,2021,Healthcare Facilities,6.2
+Portugal,2022,Transportation,4.7
+Portugal,2022,Energy,6.1
+Portugal,2022,Water Supply,6.5
+Portugal,2022,Communications,6.2
+Portugal,2022,Healthcare Facilities,5.9
+Austria,2020,Transportation,4.0
+Austria,2020,Energy,5.3
+Austria,2020,Water Supply,5.8
+Austria,2020,Communications,4.5
+Austria,2020,Healthcare Facilities,6.3
+Austria,2021,Transportation,5.0
+Austria,2021,Energy,5.5
+Austria,2021,Water Supply,5.9
+Austria,2021,Communications,5.2
+Austria,2021,Healthcare Facilities,5.8
+Austria,2022,Transportation,4.9
+Austria,2022,Energy,6.0
+Austria,2022,Water Supply,5.8
+Austria,2022,Communications,5.8
+Austria,2022,Healthcare Facilities,6.9

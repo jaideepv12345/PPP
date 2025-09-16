@@ -1,0 +1,33 @@
+Country,Year,Target_Municipalities,Actual_Municipalities,Total_Municipalities,Coverage_Percentage,Target_Exceeded_By
+Italy,2018,12,7,50,14.0,-41.7
+Italy,2019,12,12,50,24.0,0.0
+Italy,2020,12,13,50,26.0,8.3
+Italy,2021,12,15,50,30.0,25.0
+Italy,2022,12,14,50,28.0,16.7
+Spain,2019,12,5,50,10.0,-58.3
+Spain,2020,12,12,50,24.0,0.0
+Spain,2021,12,12,50,24.0,0.0
+Spain,2022,12,14,50,28.0,16.7
+Czech Republic,2019,8,4,30,13.3,-50.0
+Czech Republic,2020,8,8,30,26.7,0.0
+Czech Republic,2021,8,10,30,33.3,25.0
+Czech Republic,2022,8,9,30,30.0,12.5
+Greece,2019,8,3,30,10.0,-62.5
+Greece,2020,8,8,30,26.7,0.0
+Greece,2021,8,8,30,26.7,0.0
+Greece,2022,8,11,30,36.7,37.5
+France,2020,12,5,50,10.0,-58.3
+France,2021,12,10,50,20.0,-16.7
+France,2022,12,12,50,24.0,0.0
+Germany,2020,12,6,50,12.0,-50.0
+Germany,2021,12,10,50,20.0,-16.7
+Germany,2022,12,14,50,28.0,16.7
+Netherlands,2020,8,5,30,16.7,-37.5
+Netherlands,2021,8,7,30,23.3,-12.5
+Netherlands,2022,8,9,30,30.0,12.5
+Portugal,2020,8,4,30,13.3,-50.0
+Portugal,2021,8,6,30,20.0,-25.0
+Portugal,2022,8,9,30,30.0,12.5
+Austria,2020,8,3,30,10.0,-62.5
+Austria,2021,8,8,30,26.7,0.0
+Austria,2022,8,8,30,26.7,0.0

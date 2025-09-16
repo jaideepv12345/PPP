@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               Downtime   R-squared:                       0.768
+Model:                            OLS   Adj. R-squared:                  0.713
+Method:                 Least Squares   F-statistic:                     13.82
+Date:                Thu, 22 May 2025   Prob (F-statistic):           6.92e-07
+Time:                        12:02:02   Log-Likelihood:                -46.667
+No. Observations:                  32   AIC:                             107.3
+Df Residuals:                      25   BIC:                             117.6
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                  2.5513      5.584      0.457      0.652      -8.950      14.052
+C(Year)[T.2019]            0.9596      1.317      0.728      0.473      -1.754       3.673
+C(Year)[T.2020]           -0.4034      1.660     -0.243      0.810      -3.821       3.015
+C(Year)[T.2021]           -0.3737      1.610     -0.232      0.818      -3.689       2.942
+C(Year)[T.2022]           -0.8932      1.288     -0.693      0.494      -3.546       1.760
+Energy_Resilience         -1.0043      0.532     -1.889      0.071      -2.099       0.091
+Economic_Vulnerability     0.1757      0.070      2.510      0.019       0.032       0.320
+==============================================================================
+Omnibus:                        2.189   Durbin-Watson:                   1.366
+Prob(Omnibus):                  0.335   Jarque-Bera (JB):                1.574
+Skew:                           0.338   Prob(JB):                        0.455
+Kurtosis:                       2.150   Cond. No.                     2.21e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.21e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

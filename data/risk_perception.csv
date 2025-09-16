@@ -1,0 +1,161 @@
+Country,Year,Risk_Category,Risk_Perception
+Italy,2018,Flooding,5.5
+Italy,2018,Earthquake,6.4
+Italy,2018,Wildfire,3.7
+Italy,2018,Industrial Accident,3.8
+Italy,2018,Pandemic,2.9
+Italy,2019,Flooding,6.2
+Italy,2019,Earthquake,5.9
+Italy,2019,Wildfire,4.0
+Italy,2019,Industrial Accident,4.4
+Italy,2019,Pandemic,3.1
+Italy,2020,Flooding,7.0
+Italy,2020,Earthquake,6.7
+Italy,2020,Wildfire,3.3
+Italy,2020,Industrial Accident,4.7
+Italy,2020,Pandemic,6.3
+Italy,2021,Flooding,6.6
+Italy,2021,Earthquake,6.3
+Italy,2021,Wildfire,4.3
+Italy,2021,Industrial Accident,5.0
+Italy,2021,Pandemic,7.0
+Italy,2022,Flooding,6.0
+Italy,2022,Earthquake,6.7
+Italy,2022,Wildfire,4.3
+Italy,2022,Industrial Accident,4.7
+Italy,2022,Pandemic,7.0
+Spain,2019,Flooding,4.4
+Spain,2019,Earthquake,2.7
+Spain,2019,Wildfire,6.1
+Spain,2019,Industrial Accident,5.0
+Spain,2019,Pandemic,3.6
+Spain,2020,Flooding,3.8
+Spain,2020,Earthquake,3.2
+Spain,2020,Wildfire,6.4
+Spain,2020,Industrial Accident,4.1
+Spain,2020,Pandemic,6.6
+Spain,2021,Flooding,4.9
+Spain,2021,Earthquake,3.2
+Spain,2021,Wildfire,6.1
+Spain,2021,Industrial Accident,3.3
+Spain,2021,Pandemic,6.2
+Spain,2022,Flooding,4.7
+Spain,2022,Earthquake,3.3
+Spain,2022,Wildfire,7.0
+Spain,2022,Industrial Accident,4.2
+Spain,2022,Pandemic,6.6
+Czech Republic,2019,Flooding,4.3
+Czech Republic,2019,Earthquake,3.8
+Czech Republic,2019,Wildfire,3.1
+Czech Republic,2019,Industrial Accident,4.7
+Czech Republic,2019,Pandemic,3.2
+Czech Republic,2020,Flooding,4.0
+Czech Republic,2020,Earthquake,3.6
+Czech Republic,2020,Wildfire,4.0
+Czech Republic,2020,Industrial Accident,4.2
+Czech Republic,2020,Pandemic,6.4
+Czech Republic,2021,Flooding,4.4
+Czech Republic,2021,Earthquake,3.6
+Czech Republic,2021,Wildfire,4.4
+Czech Republic,2021,Industrial Accident,5.2
+Czech Republic,2021,Pandemic,6.1
+Czech Republic,2022,Flooding,5.7
+Czech Republic,2022,Earthquake,3.0
+Czech Republic,2022,Wildfire,4.2
+Czech Republic,2022,Industrial Accident,5.0
+Czech Republic,2022,Pandemic,6.9
+Greece,2019,Flooding,4.0
+Greece,2019,Earthquake,5.9
+Greece,2019,Wildfire,5.5
+Greece,2019,Industrial Accident,4.0
+Greece,2019,Pandemic,3.5
+Greece,2020,Flooding,4.5
+Greece,2020,Earthquake,5.9
+Greece,2020,Wildfire,6.3
+Greece,2020,Industrial Accident,4.5
+Greece,2020,Pandemic,6.7
+Greece,2021,Flooding,4.9
+Greece,2021,Earthquake,6.1
+Greece,2021,Wildfire,5.9
+Greece,2021,Industrial Accident,4.9
+Greece,2021,Pandemic,6.8
+Greece,2022,Flooding,4.8
+Greece,2022,Earthquake,6.6
+Greece,2022,Wildfire,6.8
+Greece,2022,Industrial Accident,4.6
+Greece,2022,Pandemic,7.0
+France,2020,Flooding,4.1
+France,2020,Earthquake,3.1
+France,2020,Wildfire,4.1
+France,2020,Industrial Accident,5.3
+France,2020,Pandemic,6.5
+France,2021,Flooding,4.9
+France,2021,Earthquake,3.4
+France,2021,Wildfire,4.2
+France,2021,Industrial Accident,5.1
+France,2021,Pandemic,6.5
+France,2022,Flooding,4.5
+France,2022,Earthquake,3.6
+France,2022,Wildfire,4.3
+France,2022,Industrial Accident,5.1
+France,2022,Pandemic,7.0
+Germany,2020,Flooding,3.8
+Germany,2020,Earthquake,2.7
+Germany,2020,Wildfire,4.2
+Germany,2020,Industrial Accident,5.3
+Germany,2020,Pandemic,6.4
+Germany,2021,Flooding,4.7
+Germany,2021,Earthquake,3.4
+Germany,2021,Wildfire,3.5
+Germany,2021,Industrial Accident,5.2
+Germany,2021,Pandemic,6.1
+Germany,2022,Flooding,5.0
+Germany,2022,Earthquake,3.5
+Germany,2022,Wildfire,3.8
+Germany,2022,Industrial Accident,5.3
+Germany,2022,Pandemic,6.8
+Netherlands,2020,Flooding,5.5
+Netherlands,2020,Earthquake,2.9
+Netherlands,2020,Wildfire,3.8
+Netherlands,2020,Industrial Accident,4.3
+Netherlands,2020,Pandemic,6.0
+Netherlands,2021,Flooding,5.7
+Netherlands,2021,Earthquake,3.5
+Netherlands,2021,Wildfire,3.3
+Netherlands,2021,Industrial Accident,3.8
+Netherlands,2021,Pandemic,6.1
+Netherlands,2022,Flooding,6.0
+Netherlands,2022,Earthquake,3.7
+Netherlands,2022,Wildfire,4.7
+Netherlands,2022,Industrial Accident,4.9
+Netherlands,2022,Pandemic,6.5
+Portugal,2020,Flooding,4.2
+Portugal,2020,Earthquake,2.8
+Portugal,2020,Wildfire,5.7
+Portugal,2020,Industrial Accident,4.1
+Portugal,2020,Pandemic,6.3
+Portugal,2021,Flooding,4.1
+Portugal,2021,Earthquake,3.6
+Portugal,2021,Wildfire,6.5
+Portugal,2021,Industrial Accident,4.4
+Portugal,2021,Pandemic,6.6
+Portugal,2022,Flooding,4.9
+Portugal,2022,Earthquake,3.4
+Portugal,2022,Wildfire,6.2
+Portugal,2022,Industrial Accident,4.6
+Portugal,2022,Pandemic,6.6
+Austria,2020,Flooding,3.9
+Austria,2020,Earthquake,3.2
+Austria,2020,Wildfire,3.9
+Austria,2020,Industrial Accident,4.8
+Austria,2020,Pandemic,6.6
+Austria,2021,Flooding,5.3
+Austria,2021,Earthquake,3.1
+Austria,2021,Wildfire,4.2
+Austria,2021,Industrial Accident,4.5
+Austria,2021,Pandemic,7.0
+Austria,2022,Flooding,4.3
+Austria,2022,Earthquake,3.3
+Austria,2022,Wildfire,3.9
+Austria,2022,Industrial Accident,3.8
+Austria,2022,Pandemic,6.4

@@ -1,0 +1,3 @@
+                sum_sq    df         F    PR(>F)
+C(Year)   3.819517e+10   4.0  1.200165  0.333509
+Residual  2.148183e+11  27.0       NaN       NaN

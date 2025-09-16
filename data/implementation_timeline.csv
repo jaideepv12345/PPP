@@ -1,0 +1,55 @@
+Country,Implementation_Phase,Target_Months,Actual_Months,Start_Date,Completion_Date,Time_Saved_Percent
+Italy,Stakeholder Mapping,2,2,2018-03-01,2018-05-30,25.0
+Italy,Risk Assessment,4,3,2018-03-01,2018-06-30,25.0
+Italy,Framework Development,6,4,2018-03-01,2018-07-30,25.0
+Italy,Pilot Implementation,9,7,2018-03-01,2018-10-30,25.0
+Italy,Full Implementation,12,9,2018-03-01,2018-12-30,25.0
+Italy,Monitoring & Evaluation,15,11,2018-03-01,2019-02-28,25.0
+Spain,Stakeholder Mapping,2,2,2019-02-01,2019-04-30,25.0
+Spain,Risk Assessment,4,3,2019-02-01,2019-05-30,25.0
+Spain,Framework Development,6,4,2019-02-01,2019-06-30,25.0
+Spain,Pilot Implementation,9,7,2019-02-01,2019-09-30,25.0
+Spain,Full Implementation,12,9,2019-02-01,2019-11-30,25.0
+Spain,Monitoring & Evaluation,15,11,2019-02-01,2020-01-30,25.0
+Czech Republic,Stakeholder Mapping,2,2,2019-02-01,2019-04-30,25.0
+Czech Republic,Risk Assessment,4,3,2019-02-01,2019-05-30,25.0
+Czech Republic,Framework Development,6,4,2019-02-01,2019-06-30,25.0
+Czech Republic,Pilot Implementation,9,7,2019-02-01,2019-09-30,25.0
+Czech Republic,Full Implementation,12,9,2019-02-01,2019-11-30,25.0
+Czech Republic,Monitoring & Evaluation,15,11,2019-02-01,2020-01-30,25.0
+Greece,Stakeholder Mapping,2,2,2019-02-01,2019-04-30,25.0
+Greece,Risk Assessment,4,3,2019-02-01,2019-05-30,25.0
+Greece,Framework Development,6,4,2019-02-01,2019-06-30,25.0
+Greece,Pilot Implementation,9,7,2019-02-01,2019-09-30,25.0
+Greece,Full Implementation,12,9,2019-02-01,2019-11-30,25.0
+Greece,Monitoring & Evaluation,15,11,2019-02-01,2020-01-30,25.0
+France,Stakeholder Mapping,2,2,2020-04-01,2020-06-30,25.0
+France,Risk Assessment,4,3,2020-04-01,2020-07-30,25.0
+France,Framework Development,6,4,2020-04-01,2020-08-30,25.0
+France,Pilot Implementation,9,7,2020-04-01,2020-11-30,25.0
+France,Full Implementation,12,9,2020-04-01,2021-01-30,25.0
+France,Monitoring & Evaluation,15,11,2020-04-01,2021-03-30,25.0
+Germany,Stakeholder Mapping,2,2,2020-04-01,2020-06-30,25.0
+Germany,Risk Assessment,4,3,2020-04-01,2020-07-30,25.0
+Germany,Framework Development,6,4,2020-04-01,2020-08-30,25.0
+Germany,Pilot Implementation,9,7,2020-04-01,2020-11-30,25.0
+Germany,Full Implementation,12,9,2020-04-01,2021-01-30,25.0
+Germany,Monitoring & Evaluation,15,11,2020-04-01,2021-03-30,25.0
+Netherlands,Stakeholder Mapping,2,2,2020-04-01,2020-06-30,25.0
+Netherlands,Risk Assessment,4,3,2020-04-01,2020-07-30,25.0
+Netherlands,Framework Development,6,4,2020-04-01,2020-08-30,25.0
+Netherlands,Pilot Implementation,9,7,2020-04-01,2020-11-30,25.0
+Netherlands,Full Implementation,12,9,2020-04-01,2021-01-30,25.0
+Netherlands,Monitoring & Evaluation,15,11,2020-04-01,2021-03-30,25.0
+Portugal,Stakeholder Mapping,2,2,2020-04-01,2020-06-30,25.0
+Portugal,Risk Assessment,4,3,2020-04-01,2020-07-30,25.0
+Portugal,Framework Development,6,4,2020-04-01,2020-08-30,25.0
+Portugal,Pilot Implementation,9,7,2020-04-01,2020-11-30,25.0
+Portugal,Full Implementation,12,9,2020-04-01,2021-01-30,25.0
+Portugal,Monitoring & Evaluation,15,11,2020-04-01,2021-03-30,25.0
+Austria,Stakeholder Mapping,2,2,2020-04-01,2020-06-30,25.0
+Austria,Risk Assessment,4,3,2020-04-01,2020-07-30,25.0
+Austria,Framework Development,6,4,2020-04-01,2020-08-30,25.0
+Austria,Pilot Implementation,9,7,2020-04-01,2020-11-30,25.0
+Austria,Full Implementation,12,9,2020-04-01,2021-01-30,25.0
+Austria,Monitoring & Evaluation,15,11,2020-04-01,2021-03-30,25.0

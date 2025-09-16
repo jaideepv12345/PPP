@@ -1,0 +1,47 @@
+PUBLIC-PRIVATE PARTNERSHIP INNOVATION PROJECT - SUMMARY STATISTICS
+=================================================================
+
+Total private investment mobilized: €8,276,000.00
+Investment mobilized in Italy (Milan model): €1,698,000.00
+Number of countries with implementation: 9
+Average target exceedance: -11.20%
+
+Private Investment by Country:
+  Italy: €1,698,000.00
+  Spain: €1,290,000.00
+  France: €1,099,000.00
+  Germany: €1,086,000.00
+  Greece: €782,000.00
+  Czech Republic: €758,000.00
+  Netherlands: €534,000.00
+  Austria: €516,000.00
+  Portugal: €513,000.00
+
+Private Investment by Year:
+  2018: €400,000.00
+  2019: €906,000.00
+  2020: €2,090,000.00
+  2021: €2,290,000.00
+  2022: €2,590,000.00
+
+Average Stakeholder Influence by Type (1-5 scale):
+  National Government: 4.73
+  Local Government: 4.16
+  International Organizations: 3.77
+  Private Businesses: 3.30
+  NGOs: 2.81
+  Academic Institutions: 2.78
+  Community Representatives: 2.66
+
+Average Risk Perception by Category (1-7 scale):
+  Pandemic: 6.04
+  Flooding: 4.89
+  Wildfire: 4.74
+  Industrial Accident: 4.59
+  Earthquake: 4.13
+
+Average Infrastructure Resilience Multiplier:
+  Overall: 5.56 (€1 invested saves €5.56 in recovery)
+
+Implementation Timeline Achievement:
+  Timeline acceleration: 25.00% faster than planned

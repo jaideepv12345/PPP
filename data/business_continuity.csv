@@ -1,0 +1,129 @@
+Country,Year,Business_Size,Projected_Downtime_Days
+Italy,2018,Micro (1-9 employees),13.4
+Italy,2018,Small (10-49 employees),9.6
+Italy,2018,Medium (50-249 employees),7.3
+Italy,2018,Large (250+ employees),5.3
+Italy,2019,Micro (1-9 employees),13.7
+Italy,2019,Small (10-49 employees),11.0
+Italy,2019,Medium (50-249 employees),5.8
+Italy,2019,Large (250+ employees),3.2
+Italy,2020,Micro (1-9 employees),13.6
+Italy,2020,Small (10-49 employees),10.3
+Italy,2020,Medium (50-249 employees),8.0
+Italy,2020,Large (250+ employees),7.8
+Italy,2021,Micro (1-9 employees),13.5
+Italy,2021,Small (10-49 employees),10.2
+Italy,2021,Medium (50-249 employees),7.0
+Italy,2021,Large (250+ employees),6.2
+Italy,2022,Micro (1-9 employees),12.5
+Italy,2022,Small (10-49 employees),5.5
+Italy,2022,Medium (50-249 employees),2.5
+Italy,2022,Large (250+ employees),2.0
+Spain,2019,Micro (1-9 employees),14.7
+Spain,2019,Small (10-49 employees),11.8
+Spain,2019,Medium (50-249 employees),7.6
+Spain,2019,Large (250+ employees),4.6
+Spain,2020,Micro (1-9 employees),16.6
+Spain,2020,Small (10-49 employees),13.1
+Spain,2020,Medium (50-249 employees),9.8
+Spain,2020,Large (250+ employees),7.5
+Spain,2021,Micro (1-9 employees),16.1
+Spain,2021,Small (10-49 employees),12.2
+Spain,2021,Medium (50-249 employees),9.4
+Spain,2021,Large (250+ employees),6.6
+Spain,2022,Micro (1-9 employees),10.8
+Spain,2022,Small (10-49 employees),7.1
+Spain,2022,Medium (50-249 employees),5.2
+Spain,2022,Large (250+ employees),1.2
+Czech Republic,2019,Micro (1-9 employees),14.4
+Czech Republic,2019,Small (10-49 employees),9.6
+Czech Republic,2019,Medium (50-249 employees),7.0
+Czech Republic,2019,Large (250+ employees),6.3
+Czech Republic,2020,Micro (1-9 employees),16.2
+Czech Republic,2020,Small (10-49 employees),12.0
+Czech Republic,2020,Medium (50-249 employees),7.6
+Czech Republic,2020,Large (250+ employees),7.7
+Czech Republic,2021,Micro (1-9 employees),15.6
+Czech Republic,2021,Small (10-49 employees),13.2
+Czech Republic,2021,Medium (50-249 employees),7.7
+Czech Republic,2021,Large (250+ employees),6.2
+Czech Republic,2022,Micro (1-9 employees),11.2
+Czech Republic,2022,Small (10-49 employees),8.6
+Czech Republic,2022,Medium (50-249 employees),3.9
+Czech Republic,2022,Large (250+ employees),2.3
+Greece,2019,Micro (1-9 employees),14.6
+Greece,2019,Small (10-49 employees),10.2
+Greece,2019,Medium (50-249 employees),6.6
+Greece,2019,Large (250+ employees),5.2
+Greece,2020,Micro (1-9 employees),17.1
+Greece,2020,Small (10-49 employees),11.0
+Greece,2020,Medium (50-249 employees),9.1
+Greece,2020,Large (250+ employees),6.3
+Greece,2021,Micro (1-9 employees),16.2
+Greece,2021,Small (10-49 employees),9.5
+Greece,2021,Medium (50-249 employees),7.4
+Greece,2021,Large (250+ employees),6.4
+Greece,2022,Micro (1-9 employees),12.6
+Greece,2022,Small (10-49 employees),6.9
+Greece,2022,Medium (50-249 employees),3.4
+Greece,2022,Large (250+ employees),3.9
+France,2020,Micro (1-9 employees),15.6
+France,2020,Small (10-49 employees),10.8
+France,2020,Medium (50-249 employees),10.4
+France,2020,Large (250+ employees),7.5
+France,2021,Micro (1-9 employees),15.0
+France,2021,Small (10-49 employees),12.7
+France,2021,Medium (50-249 employees),9.2
+France,2021,Large (250+ employees),6.4
+France,2022,Micro (1-9 employees),10.7
+France,2022,Small (10-49 employees),8.9
+France,2022,Medium (50-249 employees),5.7
+France,2022,Large (250+ employees),2.9
+Germany,2020,Micro (1-9 employees),18.8
+Germany,2020,Small (10-49 employees),11.9
+Germany,2020,Medium (50-249 employees),8.5
+Germany,2020,Large (250+ employees),7.3
+Germany,2021,Micro (1-9 employees),16.0
+Germany,2021,Small (10-49 employees),12.2
+Germany,2021,Medium (50-249 employees),8.8
+Germany,2021,Large (250+ employees),7.4
+Germany,2022,Micro (1-9 employees),10.7
+Germany,2022,Small (10-49 employees),9.4
+Germany,2022,Medium (50-249 employees),4.9
+Germany,2022,Large (250+ employees),4.1
+Netherlands,2020,Micro (1-9 employees),17.3
+Netherlands,2020,Small (10-49 employees),13.5
+Netherlands,2020,Medium (50-249 employees),10.6
+Netherlands,2020,Large (250+ employees),8.4
+Netherlands,2021,Micro (1-9 employees),16.6
+Netherlands,2021,Small (10-49 employees),13.3
+Netherlands,2021,Medium (50-249 employees),9.2
+Netherlands,2021,Large (250+ employees),7.7
+Netherlands,2022,Micro (1-9 employees),11.9
+Netherlands,2022,Small (10-49 employees),9.4
+Netherlands,2022,Medium (50-249 employees),4.3
+Netherlands,2022,Large (250+ employees),4.8
+Portugal,2020,Micro (1-9 employees),17.0
+Portugal,2020,Small (10-49 employees),11.6
+Portugal,2020,Medium (50-249 employees),10.1
+Portugal,2020,Large (250+ employees),7.3
+Portugal,2021,Micro (1-9 employees),16.8
+Portugal,2021,Small (10-49 employees),11.3
+Portugal,2021,Medium (50-249 employees),8.6
+Portugal,2021,Large (250+ employees),5.1
+Portugal,2022,Micro (1-9 employees),11.5
+Portugal,2022,Small (10-49 employees),5.6
+Portugal,2022,Medium (50-249 employees),3.4
+Portugal,2022,Large (250+ employees),3.8
+Austria,2020,Micro (1-9 employees),17.8
+Austria,2020,Small (10-49 employees),13.4
+Austria,2020,Medium (50-249 employees),9.0
+Austria,2020,Large (250+ employees),8.0
+Austria,2021,Micro (1-9 employees),16.0
+Austria,2021,Small (10-49 employees),10.8
+Austria,2021,Medium (50-249 employees),10.5
+Austria,2021,Large (250+ employees),7.9
+Austria,2022,Micro (1-9 employees),11.8
+Austria,2022,Small (10-49 employees),8.0
+Austria,2022,Medium (50-249 employees),5.2
+Austria,2022,Large (250+ employees),1.0

@@ -1,0 +1,225 @@
+Country,Year,Stakeholder_Type,Influence_Rating
+Italy,2018,Local Government,4.2
+Italy,2018,National Government,4.6
+Italy,2018,Private Businesses,3.3
+Italy,2018,NGOs,3.1
+Italy,2018,Community Representatives,2.5
+Italy,2018,Academic Institutions,2.5
+Italy,2018,International Organizations,4.1
+Italy,2019,Local Government,4.4
+Italy,2019,National Government,4.6
+Italy,2019,Private Businesses,3.4
+Italy,2019,NGOs,2.6
+Italy,2019,Community Representatives,2.6
+Italy,2019,Academic Institutions,2.8
+Italy,2019,International Organizations,3.1
+Italy,2020,Local Government,3.8
+Italy,2020,National Government,4.6
+Italy,2020,Private Businesses,3.1
+Italy,2020,NGOs,2.9
+Italy,2020,Community Representatives,2.5
+Italy,2020,Academic Institutions,2.4
+Italy,2020,International Organizations,4.2
+Italy,2021,Local Government,4.3
+Italy,2021,National Government,4.9
+Italy,2021,Private Businesses,3.2
+Italy,2021,NGOs,2.7
+Italy,2021,Community Representatives,2.9
+Italy,2021,Academic Institutions,2.6
+Italy,2021,International Organizations,4.0
+Italy,2022,Local Government,4.3
+Italy,2022,National Government,4.9
+Italy,2022,Private Businesses,3.6
+Italy,2022,NGOs,3.6
+Italy,2022,Community Representatives,3.0
+Italy,2022,Academic Institutions,2.7
+Italy,2022,International Organizations,4.2
+Spain,2019,Local Government,3.7
+Spain,2019,National Government,4.7
+Spain,2019,Private Businesses,2.5
+Spain,2019,NGOs,2.2
+Spain,2019,Community Representatives,2.7
+Spain,2019,Academic Institutions,2.8
+Spain,2019,International Organizations,3.7
+Spain,2020,Local Government,4.2
+Spain,2020,National Government,4.6
+Spain,2020,Private Businesses,2.9
+Spain,2020,NGOs,2.5
+Spain,2020,Community Representatives,2.6
+Spain,2020,Academic Institutions,3.0
+Spain,2020,International Organizations,3.8
+Spain,2021,Local Government,3.8
+Spain,2021,National Government,4.9
+Spain,2021,Private Businesses,3.3
+Spain,2021,NGOs,2.6
+Spain,2021,Community Representatives,3.0
+Spain,2021,Academic Institutions,3.1
+Spain,2021,International Organizations,4.1
+Spain,2022,Local Government,4.1
+Spain,2022,National Government,4.8
+Spain,2022,Private Businesses,3.7
+Spain,2022,NGOs,3.2
+Spain,2022,Community Representatives,2.8
+Spain,2022,Academic Institutions,2.8
+Spain,2022,International Organizations,3.6
+Czech Republic,2019,Local Government,3.7
+Czech Republic,2019,National Government,4.8
+Czech Republic,2019,Private Businesses,3.5
+Czech Republic,2019,NGOs,2.6
+Czech Republic,2019,Community Representatives,2.9
+Czech Republic,2019,Academic Institutions,2.7
+Czech Republic,2019,International Organizations,3.4
+Czech Republic,2020,Local Government,4.3
+Czech Republic,2020,National Government,5.0
+Czech Republic,2020,Private Businesses,3.3
+Czech Republic,2020,NGOs,3.2
+Czech Republic,2020,Community Representatives,1.9
+Czech Republic,2020,Academic Institutions,2.9
+Czech Republic,2020,International Organizations,3.7
+Czech Republic,2021,Local Government,4.2
+Czech Republic,2021,National Government,4.8
+Czech Republic,2021,Private Businesses,2.9
+Czech Republic,2021,NGOs,2.7
+Czech Republic,2021,Community Representatives,2.9
+Czech Republic,2021,Academic Institutions,3.2
+Czech Republic,2021,International Organizations,3.6
+Czech Republic,2022,Local Government,4.2
+Czech Republic,2022,National Government,4.7
+Czech Republic,2022,Private Businesses,3.9
+Czech Republic,2022,NGOs,3.0
+Czech Republic,2022,Community Representatives,2.7
+Czech Republic,2022,Academic Institutions,3.1
+Czech Republic,2022,International Organizations,3.9
+Greece,2019,Local Government,4.4
+Greece,2019,National Government,4.4
+Greece,2019,Private Businesses,3.0
+Greece,2019,NGOs,2.5
+Greece,2019,Community Representatives,2.2
+Greece,2019,Academic Institutions,2.7
+Greece,2019,International Organizations,3.7
+Greece,2020,Local Government,4.2
+Greece,2020,National Government,4.6
+Greece,2020,Private Businesses,2.9
+Greece,2020,NGOs,2.6
+Greece,2020,Community Representatives,2.6
+Greece,2020,Academic Institutions,2.5
+Greece,2020,International Organizations,3.7
+Greece,2021,Local Government,4.4
+Greece,2021,National Government,5.0
+Greece,2021,Private Businesses,3.5
+Greece,2021,NGOs,2.9
+Greece,2021,Community Representatives,2.8
+Greece,2021,Academic Institutions,2.2
+Greece,2021,International Organizations,3.8
+Greece,2022,Local Government,4.4
+Greece,2022,National Government,5.0
+Greece,2022,Private Businesses,3.5
+Greece,2022,NGOs,3.0
+Greece,2022,Community Representatives,2.9
+Greece,2022,Academic Institutions,2.5
+Greece,2022,International Organizations,4.2
+France,2020,Local Government,4.3
+France,2020,National Government,4.8
+France,2020,Private Businesses,2.9
+France,2020,NGOs,3.0
+France,2020,Community Representatives,2.2
+France,2020,Academic Institutions,2.8
+France,2020,International Organizations,4.3
+France,2021,Local Government,3.9
+France,2021,National Government,4.5
+France,2021,Private Businesses,3.3
+France,2021,NGOs,2.5
+France,2021,Community Representatives,2.2
+France,2021,Academic Institutions,2.7
+France,2021,International Organizations,3.4
+France,2022,Local Government,4.4
+France,2022,National Government,4.5
+France,2022,Private Businesses,3.9
+France,2022,NGOs,2.6
+France,2022,Community Representatives,2.7
+France,2022,Academic Institutions,3.0
+France,2022,International Organizations,3.4
+Germany,2020,Local Government,4.2
+Germany,2020,National Government,5.0
+Germany,2020,Private Businesses,2.7
+Germany,2020,NGOs,2.7
+Germany,2020,Community Representatives,2.7
+Germany,2020,Academic Institutions,2.8
+Germany,2020,International Organizations,3.2
+Germany,2021,Local Government,3.8
+Germany,2021,National Government,4.9
+Germany,2021,Private Businesses,3.4
+Germany,2021,NGOs,2.8
+Germany,2021,Community Representatives,2.8
+Germany,2021,Academic Institutions,2.5
+Germany,2021,International Organizations,3.8
+Germany,2022,Local Government,4.4
+Germany,2022,National Government,4.6
+Germany,2022,Private Businesses,4.0
+Germany,2022,NGOs,2.9
+Germany,2022,Community Representatives,2.4
+Germany,2022,Academic Institutions,3.0
+Germany,2022,International Organizations,3.5
+Netherlands,2020,Local Government,4.3
+Netherlands,2020,National Government,4.9
+Netherlands,2020,Private Businesses,2.9
+Netherlands,2020,NGOs,2.9
+Netherlands,2020,Community Representatives,2.7
+Netherlands,2020,Academic Institutions,2.8
+Netherlands,2020,International Organizations,4.2
+Netherlands,2021,Local Government,4.1
+Netherlands,2021,National Government,4.5
+Netherlands,2021,Private Businesses,3.0
+Netherlands,2021,NGOs,2.5
+Netherlands,2021,Community Representatives,2.7
+Netherlands,2021,Academic Institutions,2.8
+Netherlands,2021,International Organizations,3.8
+Netherlands,2022,Local Government,4.5
+Netherlands,2022,National Government,4.8
+Netherlands,2022,Private Businesses,3.9
+Netherlands,2022,NGOs,2.7
+Netherlands,2022,Community Representatives,3.6
+Netherlands,2022,Academic Institutions,3.0
+Netherlands,2022,International Organizations,3.5
+Portugal,2020,Local Government,3.8
+Portugal,2020,National Government,4.7
+Portugal,2020,Private Businesses,3.1
+Portugal,2020,NGOs,2.8
+Portugal,2020,Community Representatives,2.7
+Portugal,2020,Academic Institutions,2.6
+Portugal,2020,International Organizations,3.3
+Portugal,2021,Local Government,3.7
+Portugal,2021,National Government,4.6
+Portugal,2021,Private Businesses,3.6
+Portugal,2021,NGOs,2.8
+Portugal,2021,Community Representatives,2.3
+Portugal,2021,Academic Institutions,2.8
+Portugal,2021,International Organizations,3.8
+Portugal,2022,Local Government,4.0
+Portugal,2022,National Government,4.8
+Portugal,2022,Private Businesses,3.5
+Portugal,2022,NGOs,2.5
+Portugal,2022,Community Representatives,2.9
+Portugal,2022,Academic Institutions,3.0
+Portugal,2022,International Organizations,4.1
+Austria,2020,Local Government,4.4
+Austria,2020,National Government,4.2
+Austria,2020,Private Businesses,2.9
+Austria,2020,NGOs,2.8
+Austria,2020,Community Representatives,2.8
+Austria,2020,Academic Institutions,2.8
+Austria,2020,International Organizations,4.8
+Austria,2021,Local Government,4.4
+Austria,2021,National Government,5.0
+Austria,2021,Private Businesses,3.6
+Austria,2021,NGOs,2.9
+Austria,2021,Community Representatives,2.6
+Austria,2021,Academic Institutions,2.9
+Austria,2021,International Organizations,3.5
+Austria,2022,Local Government,4.2
+Austria,2022,National Government,4.7
+Austria,2022,Private Businesses,3.5
+Austria,2022,NGOs,3.5
+Austria,2022,Community Representatives,2.2
+Austria,2022,Academic Institutions,3.0
+Austria,2022,International Organizations,3.3
